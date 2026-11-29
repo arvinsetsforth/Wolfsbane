@@ -4187,3 +4187,6 @@ TODO add curves to each sections borders?
 	justify-content: space-around;
 }
 
+.landing-page-description{
+	display: block;
+}

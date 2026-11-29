@@ -4204,4 +4204,11 @@ TODO add curves to each sections borders?
 	box-shadow:none;
 	border-top: 1px solid white;
 	border-bottom: 1px solid white;
+	margin-top: 2%;
+}
+
+
+.currency{
+	color: #52734D;
+    font-weight: 600;
 }

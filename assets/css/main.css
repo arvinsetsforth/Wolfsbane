@@ -4063,6 +4063,7 @@ input, select, textarea {
 		padding-left: 2.5%;
 		margin: 0;
 	}
+
 	.child-container:hover .item-info{
 		opacity: 1;
 	}
@@ -4190,4 +4191,17 @@ TODO add curves to each sections borders?
 
 .landing-page-description{
 	display: block;
+}
+
+
+.add-to-card-button {
+	display: block;
+	border: none;
+	max-width: 100%;
+	width:100%;
+	text-align: center;
+	padding: 0;
+	box-shadow:none;
+	border-top: 1px solid white;
+	border-bottom: 1px solid white;
 }
